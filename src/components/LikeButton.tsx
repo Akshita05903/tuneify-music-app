@@ -42,7 +42,7 @@ export default function LikeButton({ track, size = "sm", className = "" }: LikeB
                         exit={{ scale: 0 }}
                         transition={{ type: "spring", stiffness: 500, damping: 15 }}
                     >
-                        <IoHeart className={`${iconSize} text-tevify`} />
+                        <IoHeart className={`${iconSize} text-Tuneify`} />
                     </motion.div>
                 ) : (
                     <motion.div

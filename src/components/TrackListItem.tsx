@@ -58,7 +58,7 @@ export default function TrackListItem({ track, index, tracks, showAlbum = true }
             {/* Index / Play icon */}
             <div className="flex items-center justify-center w-8">
                 <span
-                    className={`text-sm tabular-nums group-hover:hidden ${isCurrentTrack ? "text-tevify" : "text-muted-foreground"
+                    className={`text-sm tabular-nums group-hover:hidden ${isCurrentTrack ? "text-Tuneify" : "text-muted-foreground"
                         }`}
                 >
                     {index + 1}
@@ -90,7 +90,7 @@ export default function TrackListItem({ track, index, tracks, showAlbum = true }
                 />
                 <div className="min-w-0">
                     <p
-                        className={`text-sm font-medium truncate ${isCurrentTrack ? "text-tevify" : "text-foreground"
+                        className={`text-sm font-medium truncate ${isCurrentTrack ? "text-Tuneify" : "text-foreground"
                             }`}
                     >
                         {track.name}

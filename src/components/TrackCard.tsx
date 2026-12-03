@@ -57,7 +57,7 @@ export default function TrackCard({ track, tracks }: TrackCardProps) {
                     >
                         <Button
                             size="icon"
-                            className={`w-12 h-12 rounded-full bg-tevify hover:bg-tevify/90 text-tevify-foreground shadow-xl hover:scale-105 transition-transform opacity-0 group-hover:opacity-100 ${isCurrentlyPlaying ? "opacity-100" : ""
+                            className={`w-12 h-12 rounded-full bg-Tuneify hover:bg-Tuneify/90 text-Tuneify-foreground shadow-xl hover:scale-105 transition-transform opacity-0 group-hover:opacity-100 ${isCurrentlyPlaying ? "opacity-100" : ""
                                 }`}
                             onClick={handlePlay}
                         >
@@ -73,7 +73,7 @@ export default function TrackCard({ track, tracks }: TrackCardProps) {
                 {/* Track Info */}
                 <div className="min-w-0">
                     <p
-                        className={`text-sm font-semibold truncate ${isCurrentTrack ? "text-tevify" : "text-foreground"
+                        className={`text-sm font-semibold truncate ${isCurrentTrack ? "text-Tuneify" : "text-foreground"
                             }`}
                     >
                         {track.name}

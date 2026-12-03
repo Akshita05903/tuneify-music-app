@@ -91,7 +91,7 @@ export default function LibraryPage() {
                                     <IoHeart className="w-5 h-5 text-white" />
                                 </div>
                                 <div className="flex-1 min-w-0">
-                                    <p className="text-sm font-semibold text-tevify">Liked Songs</p>
+                                    <p className="text-sm font-semibold text-Tuneify">Liked Songs</p>
                                     <p className="text-xs text-muted-foreground">
                                         Playlist · {likedSongs.length} {likedSongs.length === 1 ? "song" : "songs"}
                                     </p>
@@ -100,7 +100,7 @@ export default function LibraryPage() {
                                     <Button
                                         variant="ghost"
                                         size="icon"
-                                        className="w-10 h-10 rounded-full opacity-0 group-hover:opacity-100 transition-opacity bg-tevify text-tevify-foreground hover:bg-tevify/90"
+                                        className="w-10 h-10 rounded-full opacity-0 group-hover:opacity-100 transition-opacity bg-Tuneify text-Tuneify-foreground hover:bg-Tuneify/90"
                                         onClick={(e) => {
                                             e.stopPropagation();
                                             handlePlayLiked();

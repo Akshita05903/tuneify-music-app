@@ -94,7 +94,7 @@ export const useLibraryStore = create<LibraryState>()(
             },
         }),
         {
-            name: "tevify-library",
+            name: "Tuneify-library",
         }
     )
 );

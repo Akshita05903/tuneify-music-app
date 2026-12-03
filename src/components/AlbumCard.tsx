@@ -43,7 +43,7 @@ export default function AlbumCard({ album }: AlbumCardProps) {
                     {/* Play Button Overlay */}
                     <Button
                         size="icon"
-                        className="absolute bottom-2 right-2 w-12 h-12 rounded-full bg-tevify hover:bg-tevify/90 text-tevify-foreground shadow-xl hover:scale-105 transition-all opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0"
+                        className="absolute bottom-2 right-2 w-12 h-12 rounded-full bg-Tuneify hover:bg-Tuneify/90 text-Tuneify-foreground shadow-xl hover:scale-105 transition-all opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0"
                         onClick={(e) => {
                             e.stopPropagation();
                             navigate(`/album/${album.id}`);

@@ -156,7 +156,7 @@ export default function ArtistPage() {
             <div className="flex items-center gap-3 sm:gap-4 px-3 sm:px-6 py-3 sm:py-4">
                 <Button
                     size="lg"
-                    className="rounded-full bg-tevify hover:bg-tevify/90 text-tevify-foreground font-semibold h-14 w-14 p-0 hover:scale-105 transition-transform shadow-lg"
+                    className="rounded-full bg-Tuneify hover:bg-Tuneify/90 text-Tuneify-foreground font-semibold h-14 w-14 p-0 hover:scale-105 transition-transform shadow-lg"
                     onClick={handlePlayAll}
                 >
                     <IoPlaySharp className="w-6 h-6 ml-0.5" />
@@ -173,7 +173,7 @@ export default function ArtistPage() {
                     variant="outline"
                     size="sm"
                     className={`rounded-full text-xs font-semibold px-6 h-8 ${followed
-                        ? "border-tevify text-tevify hover:bg-tevify/10"
+                        ? "border-Tuneify text-Tuneify hover:bg-Tuneify/10"
                         : "border-muted-foreground/50 text-foreground hover:border-foreground"
                         }`}
                     onClick={() => {

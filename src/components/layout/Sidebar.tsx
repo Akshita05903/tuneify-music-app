@@ -1,6 +1,7 @@
+
 /**
  * Sidebar Component
- * Left navigation sidebar with Tevify branding, main nav links, and library section.
+ * Left navigation sidebar with Tuneify branding, main nav links, and library section.
  * Uses shadcn/ui Button and react-icons.
  */
 
@@ -47,10 +48,10 @@ export default function Sidebar() {
                     whileTap={{ scale: 0.98 }}
                     onClick={() => navigate("/")}
                 >
-                    <div className="w-8 h-8 bg-tevify rounded-full flex items-center justify-center">
-                        <span className="text-tevify-foreground font-bold text-sm">T</span>
+                    <div className="w-8 h-8 bg-Tuneify rounded-full flex items-center justify-center">
+                        <span className="text-Tuneify-foreground font-bold text-sm">T</span>
                     </div>
-                    <span className="text-xl font-bold tracking-tight">Tevify</span>
+                    <span className="text-xl font-bold tracking-tight">Tuneify</span>
                 </motion.div>
 
                 {/* Nav Items */}
@@ -114,7 +115,7 @@ export default function Sidebar() {
                                     <IoHeart className="w-4 h-4 text-white" />
                                 </div>
                                 <div className="text-left min-w-0">
-                                    <p className="text-sm font-medium truncate text-tevify">Liked Songs</p>
+                                    <p className="text-sm font-medium truncate text-Tuneify">Liked Songs</p>
                                     <p className="text-xs text-muted-foreground truncate">
                                         Playlist · {likedSongs.length} songs
                                     </p>

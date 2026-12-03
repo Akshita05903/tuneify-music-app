@@ -1,8 +1,8 @@
 <div align="center">
 
-<h1>TEVIFY</h1>
+<h1>TUNEIFY</h1>
 
-<img src="src/assets/Tevify-image.png" alt="Tevify — Music Streaming Application" width="100%" />
+<img src="src/assets/Tuneify-image.png" alt="Tuneify — Music Streaming Application" width="100%" />
 
 ### A Modern Music Streaming Experience
 
@@ -12,7 +12,7 @@
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
 [![Zustand](https://img.shields.io/badge/Zustand-433E38?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg==&logoColor=white)](https://zustand-demo.pmnd.rs)
 
-**Tevify** is a feature-rich, Spotify-inspired music streaming web application built with modern web technologies. It delivers a premium listening experience through the Jamendo Creative Commons music catalog, featuring real-time playback, library management, artist discovery, and a fully responsive mobile-first design.
+**Tuneify** is a feature-rich, Spotify-inspired music streaming web application built with modern web technologies. It delivers a premium listening experience through the Jamendo Creative Commons music catalog, featuring real-time playback, library management, artist discovery, and a fully responsive mobile-first design.
 
 </div>
 
@@ -37,9 +37,10 @@
 
 ## Aim
 
-Tevify aims to deliver a **production-grade music streaming web application** that replicates the core user experience of Spotify while leveraging openly licensed music from Jamendo. The project serves as both a fully functional product and a technical reference for building complex, state-driven media applications with modern React patterns.
+Tuneify aims to deliver a **production-grade music streaming web application** that replicates the core user experience of Spotify while leveraging openly licensed music from Jamendo. The project serves as both a fully functional product and a technical reference for building complex, state-driven media applications with modern React patterns.
 
 **Key Objectives:**
+
 - Provide seamless music discovery, search, and playback across all devices
 - Implement persistent user libraries with liked songs, saved albums, and followed artists
 - Achieve visual and functional parity with industry-leading music streaming platforms
@@ -51,19 +52,19 @@ Tevify aims to deliver a **production-grade music streaming web application** th
 
 The current landscape of music streaming presents several challenges for both users and developers:
 
-| Problem | Impact |
-|---------|--------|
-| **Platform Lock-in** | Major streaming platforms require paid subscriptions and proprietary ecosystems |
-| **Limited Open-Source Alternatives** | Few open-source music players offer a modern, Spotify-caliber user experience |
-| **Creative Commons Discoverability** | Millions of freely licensed tracks on Jamendo lack an intuitive discovery interface |
-| **Mobile-First Gap** | Many web-based music players are built desktop-first, leaving mobile users with degraded experiences |
-| **State Complexity** | Managing global playback state, queues, and user libraries across a single-page application is architecturally challenging |
+| Problem                              | Impact                                                                                                                     |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| **Platform Lock-in**                 | Major streaming platforms require paid subscriptions and proprietary ecosystems                                            |
+| **Limited Open-Source Alternatives** | Few open-source music players offer a modern, Spotify-caliber user experience                                              |
+| **Creative Commons Discoverability** | Millions of freely licensed tracks on Jamendo lack an intuitive discovery interface                                        |
+| **Mobile-First Gap**                 | Many web-based music players are built desktop-first, leaving mobile users with degraded experiences                       |
+| **State Complexity**                 | Managing global playback state, queues, and user libraries across a single-page application is architecturally challenging |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## Solution
 
-Tevify addresses each of these challenges through a carefully architected application:
+Tuneify addresses each of these challenges through a carefully architected application:
 
 ```
 Problem                          Solution
@@ -75,13 +76,14 @@ Mobile-first gap                 Responsive design with compact mini-player
 State complexity                 Zustand stores with localStorage persistence
 ```
 
-**Tevify bridges the gap** between professional streaming platforms and open-source music players by combining Creative Commons music with a premium, responsive interface.
+**Tuneify bridges the gap** between professional streaming platforms and open-source music players by combining Creative Commons music with a premium, responsive interface.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## Features
 
 ### Core Playback
+
 - Global audio player with play, pause, skip, previous, shuffle, and repeat controls
 - Real-time progress tracking with seekable progress bar
 - Volume control with mute toggle
@@ -89,6 +91,7 @@ State complexity                 Zustand stores with localStorage persistence
 - Compact mobile mini-player with progress line indicator
 
 ### Music Discovery
+
 - Trending and popular tracks on the home feed
 - Popular artists with circular card browsing
 - Popular albums and new releases
@@ -96,6 +99,7 @@ State complexity                 Zustand stores with localStorage persistence
 - Real-time debounced search with instant results
 
 ### Library Management
+
 - Like/unlike songs with animated heart toggle (persisted to localStorage)
 - Save/unsave albums to personal collection
 - Follow/unfollow artists
@@ -103,6 +107,7 @@ State complexity                 Zustand stores with localStorage persistence
 - Filter tabs (All, Playlists, Artists, Albums) in Your Library
 
 ### Pages
+
 - **Home** -- Time-based greeting, trending tracks, popular artists, albums, genre sections
 - **Search** -- Real-time search with 16 color-coded genre tiles
 - **Artist** -- Artist profile, popular tracks (expandable), discography, follow button
@@ -113,6 +118,7 @@ State complexity                 Zustand stores with localStorage persistence
 - **Liked Songs** -- Dedicated playlist with Spotify-style purple gradient
 
 ### Design
+
 - Figtree typography (closest match to Spotify's Circular Sp)
 - Dark theme with Spotify-inspired green accent (`#1DB954`)
 - Framer Motion animations throughout
@@ -264,20 +270,20 @@ sequenceDiagram
 
 <div align="center">
 
-| Layer | Technology | Purpose |
-|:------|:-----------|:--------|
-| **Framework** | ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black) | Component-based UI with hooks |
-| **Language** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Type-safe development |
-| **Build Tool** | ![Vite](https://img.shields.io/badge/Vite_6-646CFF?style=flat-square&logo=vite&logoColor=white) | Lightning-fast HMR and bundling |
-| **Styling** | ![Tailwind](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) | Utility-first CSS framework |
-| **UI Components** | ![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white) | Accessible, composable primitives |
-| **State** | ![Zustand](https://img.shields.io/badge/Zustand-433E38?style=flat-square) | Lightweight global state management |
-| **Routing** | ![React Router](https://img.shields.io/badge/React_Router_7-CA4245?style=flat-square&logo=reactrouter&logoColor=white) | Client-side navigation |
-| **Animation** | ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) | Spring-based animations |
-| **Icons** | ![React Icons](https://img.shields.io/badge/React_Icons-E91E63?style=flat-square&logo=react&logoColor=white) | Ionicons icon set |
-| **Typography** | ![Google Fonts](https://img.shields.io/badge/Figtree-4285F4?style=flat-square&logo=googlefonts&logoColor=white) | Spotify Circular Sp alternative |
-| **API** | ![Jamendo](https://img.shields.io/badge/Jamendo_API_v3-2ECC40?style=flat-square) | Creative Commons music catalog |
-| **Persistence** | ![localStorage](https://img.shields.io/badge/localStorage-FF6F00?style=flat-square) | Client-side library persistence |
+| Layer             | Technology                                                                                                             | Purpose                             |
+| :---------------- | :--------------------------------------------------------------------------------------------------------------------- | :---------------------------------- |
+| **Framework**     | ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)                    | Component-based UI with hooks       |
+| **Language**      | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)        | Type-safe development               |
+| **Build Tool**    | ![Vite](https://img.shields.io/badge/Vite_6-646CFF?style=flat-square&logo=vite&logoColor=white)                        | Lightning-fast HMR and bundling     |
+| **Styling**       | ![Tailwind](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)     | Utility-first CSS framework         |
+| **UI Components** | ![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white)            | Accessible, composable primitives   |
+| **State**         | ![Zustand](https://img.shields.io/badge/Zustand-433E38?style=flat-square)                                              | Lightweight global state management |
+| **Routing**       | ![React Router](https://img.shields.io/badge/React_Router_7-CA4245?style=flat-square&logo=reactrouter&logoColor=white) | Client-side navigation              |
+| **Animation**     | ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)      | Spring-based animations             |
+| **Icons**         | ![React Icons](https://img.shields.io/badge/React_Icons-E91E63?style=flat-square&logo=react&logoColor=white)           | Ionicons icon set                   |
+| **Typography**    | ![Google Fonts](https://img.shields.io/badge/Figtree-4285F4?style=flat-square&logo=googlefonts&logoColor=white)        | Spotify Circular Sp alternative     |
+| **API**           | ![Jamendo](https://img.shields.io/badge/Jamendo_API_v3-2ECC40?style=flat-square)                                       | Creative Commons music catalog      |
+| **Persistence**   | ![localStorage](https://img.shields.io/badge/localStorage-FF6F00?style=flat-square)                                    | Client-side library persistence     |
 
 </div>
 
@@ -286,11 +292,11 @@ sequenceDiagram
 ## Project Structure
 
 ```
-tevify/
+Tuneify/
 ├── public/
 ├── src/
 │   ├── assets/
-│   │   └── Tevify-image.png         # App logo
+│   │   └── Tuneify-image.png         # App logo
 │   ├── components/
 │   │   ├── layout/
 │   │   │   ├── AppLayout.tsx         # Root layout shell
@@ -386,24 +392,24 @@ npm run preview
 
 ## API Reference
 
-Tevify interfaces with the **Jamendo API v3.0** through the following endpoints:
+Tuneify interfaces with the **Jamendo API v3.0** through the following endpoints:
 
-| Function | Endpoint | Description |
-|----------|----------|-------------|
-| `getPopularTracks` | `/tracks` | Fetch trending tracks by popularity |
-| `getTracksByTag` | `/tracks` | Filter tracks by genre tag |
-| `searchTracks` | `/tracks` | Full-text search across track catalog |
-| `getArtist` | `/artists` | Fetch artist profile and metadata |
-| `getArtistTracks` | `/artists/tracks` | Get all tracks by a specific artist |
-| `getArtistAlbums` | `/artists/albums` | Get discography for an artist |
-| `getPopularArtists` | `/artists` | Discover trending artists |
-| `getAlbum` | `/albums` | Fetch album metadata |
-| `getAlbumTracks` | `/albums/tracks` | Get tracklist for an album |
-| `getPopularAlbums` | `/albums` | Fetch popular albums |
-| `searchAlbums` | `/albums` | Search albums by name |
-| `getPopularPlaylists` | `/playlists` | Discover curated playlists |
-| `getPlaylistTracks` | `/playlists/tracks` | Get tracks in a playlist |
-| `getNewReleases` | `/albums` | Fetch recently released albums |
+| Function              | Endpoint            | Description                           |
+| --------------------- | ------------------- | ------------------------------------- |
+| `getPopularTracks`    | `/tracks`           | Fetch trending tracks by popularity   |
+| `getTracksByTag`      | `/tracks`           | Filter tracks by genre tag            |
+| `searchTracks`        | `/tracks`           | Full-text search across track catalog |
+| `getArtist`           | `/artists`          | Fetch artist profile and metadata     |
+| `getArtistTracks`     | `/artists/tracks`   | Get all tracks by a specific artist   |
+| `getArtistAlbums`     | `/artists/albums`   | Get discography for an artist         |
+| `getPopularArtists`   | `/artists`          | Discover trending artists             |
+| `getAlbum`            | `/albums`           | Fetch album metadata                  |
+| `getAlbumTracks`      | `/albums/tracks`    | Get tracklist for an album            |
+| `getPopularAlbums`    | `/albums`           | Fetch popular albums                  |
+| `searchAlbums`        | `/albums`           | Search albums by name                 |
+| `getPopularPlaylists` | `/playlists`        | Discover curated playlists            |
+| `getPlaylistTracks`   | `/playlists/tracks` | Get tracks in a playlist              |
+| `getNewReleases`      | `/albums`           | Fetch recently released albums        |
 
 All requests are authenticated via the `client_id` query parameter from the environment variable.
 
@@ -411,15 +417,17 @@ All requests are authenticated via the `client_id` query parameter from the envi
 
 ## Responsive Design
 
-Tevify follows a mobile-first responsive strategy:
+Tuneify follows a mobile-first responsive strategy:
 
-| Breakpoint | Layout |
-|:-----------|:-------|
-| `< 768px` (Mobile) | Bottom tab nav, compact mini-player, Tevify logo in header, 2-column grids |
-| `>= 768px` (Desktop) | Left sidebar with library, full 3-column player, 5-column grids |
+| Breakpoint           | Layout                                                                      |
+| :------------------- | :-------------------------------------------------------------------------- |
+| `< 768px` (Mobile)   | Bottom tab nav, compact mini-player, Tuneify logo in header, 2-column grids |
+| `>= 768px` (Desktop) | Left sidebar with library, full 3-column player, 5-column grids             |
 
 ### Mobile Mini-Player
+
 The mobile player displays as a compact bar above the bottom navigation, featuring:
+
 - Track artwork and title
 - Like button
 - Play/pause toggle

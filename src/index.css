@@ -12,7 +12,11 @@
 
   body {
     @apply bg-background text-foreground;
-    font-family: "Figtree", system-ui, -apple-system, sans-serif;
+    font-family:
+      "Figtree",
+      system-ui,
+      -apple-system,
+      sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -77,9 +81,9 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
-  /* Tevify brand green */
-  --color-tevify: var(--tevify);
-  --color-tevify-foreground: var(--tevify-foreground);
+  /* Tuneify brand green */
+  --color-Tuneify: var(--Tuneify);
+  --color-Tuneify-foreground: var(--Tuneify-foreground);
 }
 
 /* ── Light Theme (not primary, but defined) ───────────────── */
@@ -116,8 +120,8 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
-  --tevify: #1DB954;
-  --tevify-foreground: #ffffff;
+  --Tuneify: #1db954;
+  --Tuneify-foreground: #ffffff;
 }
 
 /* ── Dark Theme (Spotify-inspired) ────────────────────────── */
@@ -128,7 +132,7 @@
   --card-foreground: #ffffff;
   --popover: #181818;
   --popover-foreground: #ffffff;
-  --primary: #1DB954;
+  --primary: #1db954;
   --primary-foreground: #000000;
   --secondary: #1a1a1a;
   --secondary-foreground: #ffffff;
@@ -139,20 +143,20 @@
   --destructive: #e91429;
   --border: rgba(255, 255, 255, 0.08);
   --input: rgba(255, 255, 255, 0.12);
-  --ring: #1DB954;
-  --chart-1: #1DB954;
+  --ring: #1db954;
+  --chart-1: #1db954;
   --chart-2: #1ed760;
   --chart-3: #169c46;
   --chart-4: #2ad866;
   --chart-5: #14833b;
   --sidebar: #000000;
   --sidebar-foreground: #b3b3b3;
-  --sidebar-primary: #1DB954;
+  --sidebar-primary: #1db954;
   --sidebar-primary-foreground: #000000;
   --sidebar-accent: #1a1a1a;
   --sidebar-accent-foreground: #ffffff;
   --sidebar-border: rgba(255, 255, 255, 0.08);
-  --sidebar-ring: #1DB954;
-  --tevify: #1DB954;
-  --tevify-foreground: #000000;
+  --sidebar-ring: #1db954;
+  --Tuneify: #1db954;
+  --Tuneify-foreground: #000000;
 }

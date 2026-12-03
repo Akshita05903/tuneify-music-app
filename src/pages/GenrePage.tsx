@@ -105,7 +105,7 @@ export default function GenrePage() {
             <div className="flex items-center gap-3 sm:gap-4 px-3 sm:px-6 py-3 sm:py-4">
                 <Button
                     size="lg"
-                    className="rounded-full bg-tevify hover:bg-tevify/90 text-tevify-foreground font-semibold h-14 w-14 p-0 hover:scale-105 transition-transform shadow-lg"
+                    className="rounded-full bg-Tuneify hover:bg-Tuneify/90 text-Tuneify-foreground font-semibold h-14 w-14 p-0 hover:scale-105 transition-transform shadow-lg"
                     onClick={handlePlayAll}
                     disabled={loading || tracks.length === 0}
                 >

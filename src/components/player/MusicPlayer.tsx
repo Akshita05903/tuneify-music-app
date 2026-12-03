@@ -138,7 +138,7 @@ export default function MusicPlayer() {
                 {/* Progress line at top of mini-player */}
                 <div className="absolute top-0 left-0 right-0 h-[2px] bg-muted">
                     <div
-                        className="h-full bg-tevify transition-[width] duration-300"
+                        className="h-full bg-Tuneify transition-[width] duration-300"
                         style={{ width: `${progressPercent}%` }}
                     />
                 </div>
@@ -270,7 +270,7 @@ export default function MusicPlayer() {
                             max={duration || 100}
                             step={0.1}
                             onValueChange={handleSeek}
-                            className="flex-1 cursor-pointer [&_[data-slot=slider-range]]:bg-foreground hover:[&_[data-slot=slider-range]]:bg-tevify [&_[data-slot=slider-thumb]]:w-3 [&_[data-slot=slider-thumb]]:h-3 [&_[data-slot=slider-thumb]]:opacity-0 hover:[&_[data-slot=slider-thumb]]:opacity-100 [&_[data-slot=slider-track]]:h-1"
+                            className="flex-1 cursor-pointer [&_[data-slot=slider-range]]:bg-foreground hover:[&_[data-slot=slider-range]]:bg-Tuneify [&_[data-slot=slider-thumb]]:w-3 [&_[data-slot=slider-thumb]]:h-3 [&_[data-slot=slider-thumb]]:opacity-0 hover:[&_[data-slot=slider-thumb]]:opacity-100 [&_[data-slot=slider-track]]:h-1"
                         />
                         <span className="text-[11px] text-muted-foreground w-10 tabular-nums">
                             {formatTime(duration)}
@@ -297,7 +297,7 @@ export default function MusicPlayer() {
                         max={1}
                         step={0.01}
                         onValueChange={handleVolumeChange}
-                        className="w-24 cursor-pointer [&_[data-slot=slider-range]]:bg-foreground hover:[&_[data-slot=slider-range]]:bg-tevify [&_[data-slot=slider-thumb]]:w-3 [&_[data-slot=slider-thumb]]:h-3 [&_[data-slot=slider-thumb]]:opacity-0 hover:[&_[data-slot=slider-thumb]]:opacity-100 [&_[data-slot=slider-track]]:h-1"
+                        className="w-24 cursor-pointer [&_[data-slot=slider-range]]:bg-foreground hover:[&_[data-slot=slider-range]]:bg-Tuneify [&_[data-slot=slider-thumb]]:w-3 [&_[data-slot=slider-thumb]]:h-3 [&_[data-slot=slider-thumb]]:opacity-0 hover:[&_[data-slot=slider-thumb]]:opacity-100 [&_[data-slot=slider-track]]:h-1"
                     />
                 </div>
             </footer>

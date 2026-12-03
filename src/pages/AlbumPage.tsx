@@ -175,7 +175,7 @@ export default function AlbumPage() {
             <div className="flex items-center gap-3 sm:gap-4 px-3 sm:px-6 py-3 sm:py-4">
                 <Button
                     size="lg"
-                    className="rounded-full bg-tevify hover:bg-tevify/90 text-tevify-foreground font-semibold h-14 w-14 p-0 hover:scale-105 transition-transform shadow-lg"
+                    className="rounded-full bg-Tuneify hover:bg-Tuneify/90 text-Tuneify-foreground font-semibold h-14 w-14 p-0 hover:scale-105 transition-transform shadow-lg"
                     onClick={handlePlayAll}
                 >
                     <IoPlaySharp className="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" />
@@ -205,7 +205,7 @@ export default function AlbumPage() {
                     }}
                 >
                     {saved ? (
-                        <IoHeart className="w-6 h-6 text-tevify" />
+                        <IoHeart className="w-6 h-6 text-Tuneify" />
                     ) : (
                         <IoHeartOutline className="w-6 h-6 text-muted-foreground hover:text-foreground" />
                     )}
